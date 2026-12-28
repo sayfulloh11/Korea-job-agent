@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime / local data
+# NOTE: data/seen_ids.json IS tracked in git on purpose (the daily workflow
+# commits it back so the next run does not re-post the same jobs).
+data/jobs.db
+data/jobs.db-*
+data/dry_run/
+*.sqlite3
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
